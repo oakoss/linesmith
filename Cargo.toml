@@ -39,7 +39,7 @@ dialoguer = { version = "0.12", default-features = false }
 # http-transport — the statusline never talks to a remote.
 # `max-performance-safe` transitively enables `parallel`, which
 # makes `gix::Repository: Send`.
-gix = { version = "0.83", default-features = false, features = ["max-performance-safe", "status", "revision", "sha1"] }
+gix = { version = "0.90", default-features = false, features = ["max-performance-safe", "status", "revision", "sha1"] }
 # HTTP-date parser for `Retry-After` headers per ADR-0011 §Cache stack.
 # Zero-dep, ~200 LOC — smaller than pulling chrono's HTTP-date story.
 httpdate = "1"
